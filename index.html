@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>杭州仁兴河道疏浚工程有限公司 - 专注水域工程，护航通航安全</title>
+    <meta name="description" content="杭州仁兴河道疏浚工程有限公司，自2012年成立以来专注河道与航道工程，提供航道疏浚、河堤护岸打桩、围堰工程等专业水域工程服务。">
+    <meta name="keywords" content="河道疏浚,航道工程,水域工程,围堰施工,河堤加固,杭州水利工程">
+    <meta name="author" content="杭州仁兴河道疏浚工程有限公司">
+    <link rel="preload" as="image" href="1.avif" type="image/avif">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+        }
+        :root {
+            --primary-color: #1a5276;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #f8f9fa;
+            --dark-color: #333;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            color: var(--dark-color);
+            line-height: 1.6;
+            background-color: var(--light-color);
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        section {
+            padding: 60px 0;
+        }
+        h1, h2, h3 {
+            color: var(--primary-color);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        h2:after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+        .btn {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        .btn:hover {
+            background: #c0392b;
+            transform: translateY(-3px);
+        }
+        header {
+            background: var(--primary-color);
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        nav ul li {
+            margin-left: 25px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #aed6f1;
+        }
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+        .hero {
+            background: linear-gradient(rgba(26, 82, 118, 0.8), rgba(52, 152, 219, 0.8)), 
+                        image-set("1.avif" type("image/avif")) no-repeat center center/cover;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .about-text {
+            flex: 1;
+        }
+        .about-image {
+            flex: 1;
+            text-align: center;
+        }
+        .about-image img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .services {
+            background: #f1f8ff;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+        .service-card h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+        .project-item {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .project-item:hover {
+            transform: translateY(-5px);
+        }
+        .project-img {
+            height: 200px;
+            overflow: hidden;
+        }
+        .project-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+        .project-item:hover .project-img img {
+            transform: scale(1.05);
+        }
+        .project-info {
+            padding: 15px;
+            text-align: center;
+        }
+        .contact-content {
+            display: flex;
+            gap: 40px;
+        }
+        .contact-info {
+            flex: 1;
+        }
+        .contact-details {
+            background: #e8f4fc;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        .contact-details p {
+            margin-bottom: 10px;
+        }
+        footer {
+            background: var(--primary-color);
+            color: white;
+            padding: 40px 0 20px;
+            text-align: center;
+        }
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            nav ul {
+                margin-top: 15px;
+                justify-content: center;
+            }
+            nav ul li {
+                margin: 0 10px;
+            }
+            .about-content, .contact-content {
+                flex-direction: column;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+        @media (max-width: 576px) {
+            .mobile-menu-btn {
+                display: block;
+                position: absolute;
+                top: 15px;
+                right: 20px;
+            }
+            nav {
+                display: none;
+                width: 100%;
+                margin-top: 15px;
+            }
+            nav.active {
+                display: block;
+            }
+            nav ul {
+                flex-direction: column;
+            }
+            nav ul li {
+                margin: 5px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">杭州仁兴河道疏浚工程有限公司</div>
+            <button class="mobile-menu-btn">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="#about">关于我们</a></li>
+                    <li><a href="#services">业务范围</a></li>
+                    <li><a href="#projects">工程案例</a></li>
+                    <li><a href="#contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>专注水域工程，护航通航安全</h1>
+            <p>自2012年成立以来，杭州仁兴河道疏浚工程有限公司始终深耕河道与航道工程领域，以"专业设备+实战经验"为核心竞争力，为政府单位、基建企业、水利项目方提供"定制化+高可靠"的水域工程解决方案，十余年间已成为区域内水域工程服务的优选合作伙伴。</p>
+            <a href="#contact" class="btn" style="margin-top: 20px;">立即咨询</a>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <h2>关于我们</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>我们深知设备是工程质量的基石，公司现配备全系列定位桩工程船舶：大型船舶可高效完成宽航道、深水域的规模化作业，中型船舶适配常规河道的标准化施工，小型船舶则针对特殊场景灵活调度，形成覆盖不同水域工况的"全场景作业矩阵"，确保各类项目高效推进。</p>
+                    <p>十余载行业深耕，我们始终以"客户需求"为导向，从项目勘察、方案设计到现场施工、后期维护，提供"一站式"服务，累计完成百余项河道疏浚、河堤加固、围堰施工项目，以过硬的工程质量赢得客户广泛认可。</p>
+                </div>
+                <div class="about-image">
+                    <img src="1.avif" alt="河道疏浚工程现场" loading="lazy" width="600" height="400" style="object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>业务范围</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3>航道疏浚</h3>
+                    <p>采用先进清淤设备与精准定位技术，高效清除航道内淤泥、沉渣及各类杂物，恢复并提升航道通航深度与宽度，保障船舶航行安全，助力航运效率提升。</p>
+                </div>
+                <div class="service-card">
+                    <h3>航道河堤护岸打桩</h3>
+                    <p>结合河堤地质条件定制打桩方案，选用高强度桩体材料，通过标准化施工流程强化河堤结构稳定性，有效抵御水流冲刷、汛期冲击，延长护岸使用寿命。</p>
+                </div>
+                <div class="service-card">
+                    <h3>围堰工程</h3>
+                    <p>依据水下施工需求，设计并搭建临时隔水围堰结构，采用防渗、加固工艺确保围堰密封性与安全性，为水下基础施工、管线铺设等作业创造干燥、安全的作业环境。</p>
+                </div>
+                <div class="service-card">
+                    <h3>特殊水域施工</h3>
+                    <p>针对狭窄河道、浅滩水域、库区支流等"通航难、作业难"的特殊场景，专项研发小型定位桩施工技术，突破空间与地形限制，量身定制施工方案，高效解决传统设备无法进场的施工难题。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2>工程案例</h2>
+            <div class="projects-grid">
+                <div class="project-item">
+                    <div class="project-img">
+                        <img src="2.avif" alt="航道疏浚工程" loading="lazy" width="400" height="200">
+                    </div>
+                    <div class="project-info">
+                        <h3>航道疏浚项目</h3>
+                        <p>高效清除航道内淤泥、沉渣及各类杂物</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-img">
+                        <img src="3.avif" alt="河堤护岸打桩工程" loading="lazy" width="400" height="200">
+                    </div>
+                    <div class="project-info">
+                        <h3>河堤护岸打桩项目</h3>
+                        <p>强化河堤结构稳定性，抵御水流冲刷</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-img">
+                        <img src="4.avif" alt="围堰工程项目" loading="lazy" width="400" height="200">
+                    </div>
+                    <div class="project-info">
+                        <h3>围堰工程项目</h3>
+                        <p>为水下基础施工创造干燥、安全的作业环境</p>
+                    </div>
+                </div>
+                <div class="project-item">
+                    <div class="project-img">
+                        <img src="5.avif" alt="特殊水域施工项目" loading="lazy" width="400" height="200">
+                    </div>
+                    <div class="project-info">
+                        <h3>特殊水域施工项目</h3>
+                        <p>突破空间与地形限制，解决传统设备无法进场的施工难题</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>联系我们</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>选择仁兴，就是选择"专业团队+可靠设备+安心服务"</h3>
+                    <p>在核心业务领域，我们以"精准、安全、高效"为标准，提供全流程专业服务。此外，公司可承接更多水域相关定制化业务，具体可根据您的项目需求详谈。</p>
+                    <div class="contact-details">
+                        <p><strong>公司名称：</strong>杭州仁兴河道疏浚工程有限公司</p>
+                        <p><strong>联系电话：</strong>13305819969（24小时响应，可随时沟通项目细节）</p>
+                        <p><strong>业务范围：</strong>航道疏浚、河堤护岸打桩、围堰工程、特殊水域施工</p>
+                        <p><strong>服务理念：</strong>专注水域工程，护航通航安全</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>杭州仁兴河道疏浚工程有限公司 &copy; 2023 版权所有</p>
+            <p>电话：13305819969 | 专注水域工程，护航通航安全 | 让我们携手守护水域生态与通航安全！</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.mobile-menu-btn').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.querySelector('nav').classList.remove('active');
+            });
+        });
+        document.addEventListener('click', function(e) {
+            const nav = document.querySelector('nav');
+            const menuBtn = document.querySelector('.mobile-menu-btn');
+            if (nav.classList.contains('active') && !nav.contains(e.target) && !menuBtn.contains(e.target)) {
+                nav.classList.remove('active');
+            }
+        });
+    </script>
+</body>
+</html>
